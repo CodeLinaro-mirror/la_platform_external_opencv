@@ -68,6 +68,7 @@ LOCAL_CFLAGS := $(LOCAL_C_INCLUDES:%=-I%)
 
 LOCAL_CFLAGS +=  \
        -Wall -Werror \
+       -Wno-implicit-fallthrough \
        -Wno-sizeof-pointer-memaccess \
        -Wno-deprecated-register \
        -Wno-sign-compare \
