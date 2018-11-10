@@ -432,7 +432,7 @@ isqrt(int x)
 	 *	whether (op - res - one) underflowed.
 	 */
 	
-	register int op, res, one;
+	int op, res, one;
 	
 	op = x;
 	res = 0;
